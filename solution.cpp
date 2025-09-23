@@ -2,7 +2,7 @@
 #include <cstring>
 #include <stdexcept>
 
-// Function prototypes
+
 void addStudent(const char* name, double gpa, char* names[], double gpas[], int& size, int capacity);
 void updateGPA(double* gpaPtr, double newGpa);
 void printStudent(const char* name, const double& gpa);
@@ -13,7 +13,6 @@ void addStudent(const char* name, double gpa, char* names[], double gpas[], int&
         throw "List full";
     }
     
-    // Allocate memory for the new name
     char* newName = new char[strlen(name) + 1];
     strcpy(newName, name);
     
